@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.3](https://github.com/piconic-ai/sora/compare/v0.1.2...v0.1.3) - 2026-12-09
+
+- Update BarefootJS to 0.43 and Hono to v5, and move the Worker config to cf by @kfly8 in https://github.com/piconic-ai/sora/pull/41
+
 ## [v0.1.2](https://github.com/piconic-ai/sora/compare/v0.1.1...v0.1.2) - 2026-09-23
 
 - Fix release branch push failing on the second+ release by @kfly8 in https://github.com/piconic-ai/sora/pull/35
