@@ -19,7 +19,7 @@
     "@barefootjs/jsx": "^0.43.0",
     "@barefootjs/router": "^0.43.0",
     "@barefootjs/shared": "^0.43.0",
-    "hono": "^4.6.0"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@barefootjs/cli": "^0.43.0",
