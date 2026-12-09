@@ -34,7 +34,7 @@ bun run dev
 
 `bun run dev` builds once (`vite build` + `unocss`), then runs three
 watchers in parallel (`vite dev` / `unocss --watch` /
-`wrangler dev --live-reload`). Open http://localhost:8787.
+`cf dev -- --live-reload`). Open http://localhost:8787.
 
 ```sh
 bun run test      # Vitest (parser + layout logic in src/lib)
@@ -60,15 +60,28 @@ lives in this repo or in GitHub.
   pushing, check the "Workers Builds: sora" check run on your commit
   (or Cloudflare dashboard → sora Worker → Previews) for the exact URL.
   Each Preview has its own logs and traces under its Observability tab.
-  Previews are configured by the `previews` block in `wrangler.jsonc`
-  and never become the production deployment.
+  Previews are configured by the `ctx.isPreview` branch in
+  `cloudflare.config.ts` and never become the production deployment.
+
+Workers Builds settings (Cloudflare dashboard → sora Worker → Settings →
+Build):
+
+| Setting | Production (`release`) | Preview (other branches) |
+| --- | --- | --- |
+| Build command | `bun run build` | `bun run build` |
+| Deploy command | `bun run deploy:production` | `bun run deploy:preview` |
+
+Workers Builds runs `bun install --frozen-lockfile` itself before the
+build command. The deploy scripts call `cf deploy` / `cf previews deploy`,
+so what they run changes together with the commit being built.
 
 ```sh
-bun run deploy   # vite build && unocss && wrangler deploy — manual/local fallback
-bun run build && bunx wrangler preview   # Preview of the current branch, from your machine
+bun run deploy   # vite build && unocss && cf deploy — manual/local fallback
+bun run build && bun run deploy:preview   # Preview of the current branch, from your machine
 ```
 
-Adjust `name` / `compatibility_date` in `wrangler.jsonc` as needed.
+The Worker is configured in `cloudflare.config.ts`; build settings for
+the Wrangler bundler (the assets directory) are in `wrangler.config.ts`.
 
 ## Docs
 

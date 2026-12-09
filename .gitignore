@@ -2,8 +2,9 @@
 public/components/
 dist/
 
-# Wrangler local state (dev session, worker logs)
+# Wrangler and cf local state (dev session, worker logs, build output)
 .wrangler/
+.cloudflare/
 
 # Playwright e2e output
 /test-results/

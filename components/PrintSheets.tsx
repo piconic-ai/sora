@@ -15,12 +15,6 @@ interface PrintSheetsProps {
 // vanishes on the finished card.
 const DOT_R_MM = 0.4
 
-// Spread from a const literal, not inline or from a function call:
-// preserveAspectRatio isn't in @barefootjs/jsx's <svg> types yet, and only a
-// const-literal spread folds statically into the client template — a
-// function-call spread stays dynamic and drops out of it.
-const marksSvgAttrs: Record<string, string> = { preserveAspectRatio: 'none' }
-
 interface SheetVM {
   styleVars: string
   bands: BandVM[]
@@ -82,7 +76,7 @@ export function PrintSheets(props: PrintSheetsProps) {
               </div>
             ))}
           </div>
-          <svg className="marks" viewBox={`0 0 ${A4.widthMm} ${A4.heightMm}`} {...marksSvgAttrs}>
+          <svg className="marks" viewBox={`0 0 ${A4.widthMm} ${A4.heightMm}`} preserveAspectRatio="none">
             {sheet.dots.map((dot, di) => (
               <circle key={di} cx={dot.x} cy={dot.y} r={DOT_R_MM} />
             ))}

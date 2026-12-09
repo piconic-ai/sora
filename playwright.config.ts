@@ -39,11 +39,11 @@ export default defineConfig({
     },
   ],
   webServer: {
-    // Assets must be prebuilt before wrangler dev serves them (unlike
+    // Assets must be prebuilt before cf dev serves them (unlike
     // `bun run dev`, which watches — not needed for a one-shot test run).
     // `--live-reload` off: its injected websocket is noise here and could
     // perturb the pagehide-flush timing tests.
-    command: `bun run build && wrangler dev --port ${port}`,
+    command: `bun run build && cf dev -- --port ${port}`,
     url: baseURL,
     reuseExistingServer: !process.env.CI,
     timeout: 60000,
