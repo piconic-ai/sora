@@ -45,6 +45,11 @@ jobs:
 
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
 
+      # cf (the dev server below) needs Node.js 22.23+ or 24.22+.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
       - run: bun install --frozen-lockfile
 
       - name: Cache Playwright browsers
@@ -56,7 +61,7 @@ jobs:
       - name: Install Playwright browsers
         run: bunx playwright install --with-deps chromium firefox webkit
 
-      - name: E2E tests (playwright.config.ts builds the app and starts wrangler dev itself)
+      - name: E2E tests (playwright.config.ts builds the app and starts cf dev itself)
         run: bun run test:e2e
         env:
           CI: true
