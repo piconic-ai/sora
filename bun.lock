@@ -4,17 +4,17 @@
     "": {
       "name": "sora",
       "dependencies": {
-        "@barefootjs/client": "^0.31.1",
-        "@barefootjs/hono": "^0.31.1",
-        "@barefootjs/jsx": "^0.31.1",
-        "@barefootjs/router": "^0.31.1",
-        "@barefootjs/shared": "^0.31.1",
+        "@barefootjs/client": "^0.43.0",
+        "@barefootjs/hono": "^0.43.0",
+        "@barefootjs/jsx": "^0.43.0",
+        "@barefootjs/router": "^0.43.0",
+        "@barefootjs/shared": "^0.43.0",
         "hono": "^4.6.0",
       },
       "devDependencies": {
-        "@barefootjs/cli": "^0.31.1",
-        "@barefootjs/test": "^0.31.1",
-        "@barefootjs/vite": "^0.31.1",
+        "@barefootjs/cli": "^0.43.0",
+        "@barefootjs/test": "^0.43.0",
+        "@barefootjs/vite": "^0.43.0",
         "@cloudflare/workers-types": "^4.20260702.1",
         "@playwright/test": "^1.61.1",
         "@types/node": "^22.0.0",
@@ -33,21 +33,21 @@
   "packages": {
     "@antfu/install-pkg": ["@antfu/install-pkg@2.0.1", "", { "dependencies": { "package-manager-detector": "^1.7.0", "tinyexec": "^1.2.4" } }, "sha512-iCKVQcIC0e3oDxEfs3SHQGW+ovhBMZmS1TE+bTk50rVyMCBmCfClv7Qi3HQKlumYwvjb/iIMeWCW2i67q6kFfQ=="],
 
-    "@barefootjs/cli": ["@barefootjs/cli@0.31.10", "", { "dependencies": { "@barefootjs/client": "0.31.10", "@barefootjs/shared": "0.31.10", "esbuild": "^0.25.0", "typescript": "^5.0.0", "vite": "^6.0.0" }, "bin": { "bf": "dist/index.js" } }, "sha512-Jd4463yhu/O8ZtyBS14FAoZqoA/hFi/Iks1DzRRfW13lXCZfRNRhs5gL3r7zEV+BFWfS0KNtWvs+XXDnACPFGw=="],
+    "@barefootjs/cli": ["@barefootjs/cli@0.43.0", "", { "dependencies": { "@barefootjs/client": "0.43.0", "@barefootjs/shared": "0.43.0", "esbuild": "^0.25.0", "typescript": "^5.0.0", "vite": "^6.0.0" }, "bin": { "bf": "dist/index.js" } }, "sha512-ZUJdEm+j/GOP6pc6WYPcBxh/a8HFeg8wqczv9GZJGNrdb8loRm7xqgpfjua3eoOnME8KD/K4C1DpcUhGphI3TA=="],
 
-    "@barefootjs/client": ["@barefootjs/client@0.31.10", "", { "dependencies": { "@barefootjs/shared": "0.31.10" }, "peerDependencies": { "@barefootjs/jsx": ">=0.2.0" }, "optionalPeers": ["@barefootjs/jsx"] }, "sha512-MUYpl8LeBBzKYO3es4F4urdw+goIwZt+/NBPPK8Y4bzP3/7HrXsIf4Hvuxo/oiaulkAyxcUnGOfylvR5+20fRQ=="],
+    "@barefootjs/client": ["@barefootjs/client@0.43.0", "", { "dependencies": { "@barefootjs/shared": "0.43.0" }, "peerDependencies": { "@barefootjs/jsx": ">=0.2.0" }, "optionalPeers": ["@barefootjs/jsx"] }, "sha512-Yev1l2MC6gCLNk/Yz5QFxE8VKSuhozZMmubNHNBUzQMi5E3a1B4x7OmO0aJsNW+2QuPyFuDarYdpc1yqx4t8Pw=="],
 
-    "@barefootjs/hono": ["@barefootjs/hono@0.31.10", "", { "peerDependencies": { "@barefootjs/client": ">=0.2.0", "@barefootjs/jsx": ">=0.2.0", "@barefootjs/shared": ">=0.2.0", "@barefootjs/vite": ">=0.2.0", "hono": "^4.0.0", "vite": "^6.0.0" }, "optionalPeers": ["@barefootjs/vite", "vite"] }, "sha512-y/ebwXZo1cfHGatWD5m40gWW/K7f4OTw5bcLAb//fs6eM6nGqn6fGOSfBguizfIBTEH/bRpUlTfG+m2+bsdifw=="],
+    "@barefootjs/hono": ["@barefootjs/hono@0.43.0", "", { "peerDependencies": { "@barefootjs/client": ">=0.2.0", "@barefootjs/jsx": ">=0.2.0", "@barefootjs/shared": ">=0.43.0", "@barefootjs/vite": ">=0.2.0", "hono": "^4.0.0", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@barefootjs/vite", "vite"] }, "sha512-7foNHgxqcVZryRESqinnNEerNadKGhVd2qqlL50c7ooHI/AJrr/qPEgP1W5/gM1YsDAsWFBWn5MJdCLLcHKb3A=="],
 
-    "@barefootjs/jsx": ["@barefootjs/jsx@0.31.10", "", { "dependencies": { "@barefootjs/shared": "0.31.10" }, "peerDependencies": { "@barefootjs/client": ">=0.2.0", "typescript": "^5.0.0" } }, "sha512-v+GvifTIUR27Shj1KHqicDK7uuwGO1CGgiI50DI9oAq3D1SpjcXcyYvcgKVpPddMZ+Vw9Edh0A1t3b+7vlWfcA=="],
+    "@barefootjs/jsx": ["@barefootjs/jsx@0.43.0", "", { "dependencies": { "@barefootjs/shared": "0.43.0" }, "peerDependencies": { "@barefootjs/client": ">=0.2.0", "typescript": "^5.0.0" } }, "sha512-GX/h3aImiKuE4xert1gOr0cV1GUz9mpCvd7gzZVVtWq7AU2PnI29HyvJAY5Cjbt1yjMuWHpgSBNYJz9WZruB+g=="],
 
-    "@barefootjs/router": ["@barefootjs/router@0.31.10", "", { "dependencies": { "@barefootjs/shared": "0.31.10" }, "peerDependencies": { "@barefootjs/client": ">=0.14.0" }, "optionalPeers": ["@barefootjs/client"] }, "sha512-XC7xjg4nPQXisjS02OhogdwAntgrcM0DCk3gmkouaiyuMSm6KsVqG/XkE/ATysk7qbwYCkPowuLclpoFR1v1fw=="],
+    "@barefootjs/router": ["@barefootjs/router@0.43.0", "", { "dependencies": { "@barefootjs/shared": "0.43.0" }, "peerDependencies": { "@barefootjs/client": ">=0.14.0" }, "optionalPeers": ["@barefootjs/client"] }, "sha512-/MwrjMnP8hDcmBzIdY+SNAGs6Pc/Ww8uGybRx4Ty7UOXij8g693ex4qqf9LtXJEC39ac2ggVdJbwJxMjS1Irsw=="],
 
-    "@barefootjs/shared": ["@barefootjs/shared@0.31.10", "", {}, "sha512-KI5f8v/X6c/h12TABAtAYgMncsKCeyjx6yxwtmBaHuoHaJP8EUk2lbl4BMo5mqu9qqDj8F5dVd1q9g/PZHFOKQ=="],
+    "@barefootjs/shared": ["@barefootjs/shared@0.43.0", "", {}, "sha512-7h+7ToJOUCnz5+OSBmdRXBSS3492Y1mZN2t41Aivm5m44zoeGI5DwJoNO6u5At7Or9AtuK13jMThA3+xFLx9xg=="],
 
-    "@barefootjs/test": ["@barefootjs/test@0.31.10", "", { "dependencies": { "@barefootjs/jsx": "0.31.10" } }, "sha512-vM0+bNugOPLPVw3zeSzmqtDuAIp6zgXjzQAVaSiQu/qsiMYekpLXAvl9mi70wicHqQz5tCG78Y5aPIoQ5eTqww=="],
+    "@barefootjs/test": ["@barefootjs/test@0.43.0", "", { "dependencies": { "@barefootjs/jsx": "0.43.0" } }, "sha512-bl/ES2laNcZ9JUUoTRRyRKA1U0fAu8foGj9YQNXcsO6jyK+W+Dl3eV43zgdWXUtXC1uW+kf2MQIE4W8DWCh37w=="],
 
-    "@barefootjs/vite": ["@barefootjs/vite@0.31.10", "", { "dependencies": { "@barefootjs/shared": "0.31.10" }, "peerDependencies": { "@barefootjs/jsx": ">=0.2.0", "vite": "^6.0.0" } }, "sha512-96Tvj4aF6jEmZi01Nf0873dQh111p4K/P9rAzvWY9B7whAd7iRCWFxUzkgMwR7puTrJwZENOnvnoM2Hy4+yPng=="],
+    "@barefootjs/vite": ["@barefootjs/vite@0.43.0", "", { "dependencies": { "@barefootjs/shared": "0.43.0" }, "peerDependencies": { "@barefootjs/jsx": ">=0.2.0", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" } }, "sha512-qoXFHS659ni/EZka2WRcBpR2769NbQ3e1A9vvD8+UKHnRw1sidhzNfoO+khi1AK3FBBbFpenBxSPzExYJHFR8g=="],
 
     "@cloudflare/kv-asset-handler": ["@cloudflare/kv-asset-handler@0.5.0", "", {}, "sha512-jxQYkj8dSIzc0cD6cMMNdOc1UVjqSqu8BZdor5s8cGjW2I8BjODt/kWPVdY+u9zj3ms75Q5qaZgnxUad83+eAg=="],
 
